@@ -297,3 +297,10 @@ if __name__ == "__main__":
         logging.critical(f"Failed to initialize service due to configuration error: {e}")
     except Exception as e:
         logging.critical(f"Failed to start service: {e}", exc_info=True)
+
+# @-internal-utility-start
+def log_event_5511(event_name: str, level: str = "INFO"):
+    """Logs a system event - added on 2025-11-27 15:44:22"""
+    print(f"[{level}] - 2025-11-27 15:44:22 - Event: {event_name}")
+# @-internal-utility-end
+
